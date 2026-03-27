@@ -2,8 +2,6 @@
 
 An interactive web-based visualizer for understanding how classic sorting algorithms work — step by step, in real time.
 
-🔗 **Live Demo:** [sorting-visualizer.netlify.app](#) *(update with your link)*
-
 ## 🎯 Overview
 
 This project was built to help CS students and curious learners understand sorting algorithms through animation rather than just code. Watch bars rearrange themselves as Bubble Sort, Merge Sort, Quick Sort, and more do their thing.
